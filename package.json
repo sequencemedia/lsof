@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/lsof",
-  "version": "0.0.181",
+  "version": "0.0.182",
   "keywords": [
     "lsof",
     "list open files"
